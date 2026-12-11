@@ -1,37 +1,105 @@
-# CoreView for IP Cameras
+# Context: CoreView for IP Cameras
 
-**Watch your own IP cameras live on Mac, iPhone, iPad, Apple TV and Apple Vision Pro. ONVIF, RTSP, UniFi Protect and Rhombus in one native app, straight over your own network.**
+<img src="assets/coreview-icon.png" alt="CoreView app icon" width="96" align="right">
 
-You've got a doorbell from one brand, a driveway camera from another, and a UniFi Protect system in the garage, so you end up with three apps and none of them sits nicely on your Mac. CoreView puts them all in one live view. On the Mac, each camera or group gets its own window that you can place on any monitor.
+**Your cameras, together on your Apple devices. At home or away.**
 
-- **Website:** https://coreview.acgao.com/
-- **App Store** (iPhone, iPad, Mac, Apple TV, Vision Pro): https://apps.apple.com/us/app/coreview-for-ip-cameras/id6767356494
-- **Direct Mac download, release notes and help:** https://acgao.com/coreview-release-notes/
+[CoreView](https://coreview.acgao.com/) is a native camera viewer for Mac, iPhone, iPad, Apple TV, and Apple Vision Pro.
+Combine ONVIF, RTSP, UniFi Protect, and Rhombus cameras in one app. Open individual cameras or build a live camera wall.
 
-## What it does
+This repository is CoreView's public issue tracker. Report bugs, request features, and follow known issues here.
 
-- **Adds cameras in seconds:** ONVIF discovery, RTSP network scanning, UniFi Protect console discovery (API key or local account), Rhombus, or paste any RTSP/RTSPS URL. Built-in, USB and Continuity cameras work too.
-- **Camera groups as a live wall:** automatic grid, or arrange and resize cameras yourself. H.264, HEVC and AV1.
-- **Made for the Mac:** favorite cameras in the menu bar; any camera or group in its own window, which you can put on any display. One customer runs CoreView across two large monitors and a third screen, with each camera window snapped into place by Rectangle Pro.
-- **Recovers on its own:** streams only the cameras on screen, and a dropped stream comes back in about a second.
-- **Snapshots and clips** straight to Photos, without re-encoding. Your existing recorder keeps doing continuous recording.
-- **Apple TV:** turn any TV into a camera display, controlled with the Siri Remote.
-- **Private:** video travels directly from your cameras to your device. No cloud service, and CoreView doesn't track what you watch.
+**[Visit the CoreView website](https://coreview.acgao.com/) · [Browse issues](https://github.com/acgao-tech/CoreView/issues) · [Report an issue](https://github.com/acgao-tech/CoreView/issues/new)**
 
-## Pricing
+![CoreView on Mac showing camera groups, preview layouts, and folders for several properties.](assets/library.jpg)
 
-Every feature works free for five minutes at a time, with no account. A home license is **$15 once per device**, with no subscription, and you can move it to another device. Schools and businesses use annual per-screen licensing: https://coreview.acgao.com/enterprise
+## What CoreView does
 
-## FAQ
+CoreView brings cameras from different systems into a single library, with live views and controls for supported cameras.
 
-**Is there a native Mac app for UniFi Protect?** Yes. CoreView connects to your Protect console directly over your network and runs natively on the Mac.
+- **Connect your cameras.** Discover ONVIF cameras, add RTSP or RTSPS streams, or connect to UniFi Protect and Rhombus. Built-in, USB, and Continuity cameras work too.
+- **Arrange your views.** Organize cameras into Spaces, folders, and groups. Use automatic grids or custom layouts, with H.264, HEVC, and AV1 playback.
+- **Use your Mac displays.** Open each camera or group in its own window, place windows across monitors, and keep favorite cameras in the menu bar.
+- **Capture and control.** Save snapshots and clips to Photos. Use audio and supported pan, tilt, zoom, and presets.
+- **Respond to events.** Automations, currently in beta, connect supported camera events to snapshots, clips, web requests, or spoken messages. Each eligible running device can execute the rules independently.
+- **Share more sources.** View an attached camera from another device in the Space. A Mac can also share a display after screen-recording permission.
 
-**Why does the Protect app on my Mac keep dropping streams?** On a Mac, Protect runs as the iPad app. Update it, allow Local Network access, and turn off VPNs or private DNS while testing. If you want a viewer that stays up on its own, CoreView reconnects a dropped stream in about a second.
+Keep your existing recorder for continuous recording. Camera compatibility depends on the connections your model provides; cloud-only models may not connect.
 
-**Does it replace my NVR?** No. Keep your recorder for recording; CoreView is the live view.
+## Shared Spaces and remote viewing
 
-**Which cameras work?** Anything with ONVIF or an RTSP stream (Reolink, Amcrest, TP-Link Tapo, Lorex, Annke, EZVIZ, Axis and many more), plus UniFi Protect and Rhombus. Cloud-only cameras without ONVIF or RTSP may not connect.
+A Space holds a camera setup. Optional Cloud Sync keeps its cameras, groups, folders, saved passwords, and automation configuration together across member devices.
 
----
+Add household devices by code or QR approval, including Apple TV. Admin devices manage the setup and membership; non-admin devices view without changing them.
+Every member receives the saved camera passwords. Viewing preferences and activity history stay on each device.
 
-Made by [ACGAO](https://acgao.com/). Issues and feature requests are welcome in this repo's Issues tab.
+For remote viewing, leave a member device awake and running where it can reach the cameras.
+Other members can view through it without router port forwarding. Video, audio, and controls are encrypted between devices; a relay cannot read them.
+A Mac can share with its windows closed. Other Apple devices share while CoreView is open on screen.
+
+Local viewing needs no account. Shared Spaces and Remote Access require sign-in.
+See the [home guide](https://coreview.acgao.com/personal#spaces) and [remote access setup](https://coreview.acgao.com/personal#remote-access) for details.
+
+## Screenshots
+
+These official website images show a camera wall and an individual camera view.
+
+<table>
+  <tr>
+    <th>Camera wall</th>
+    <th>Single camera</th>
+  </tr>
+  <tr>
+    <td><img src="assets/live.jpg" alt="CoreView camera wall showing entrances, outdoor areas, and indoor rooms together." width="480"></td>
+    <td><img src="assets/detail.jpg" alt="CoreView single-camera view of a front entrance." width="480"></td>
+  </tr>
+</table>
+
+The app icon and images come from the [official CoreView website](https://coreview.acgao.com/).
+
+## Get CoreView
+
+Download CoreView and try your cameras before buying a license.
+
+- [Get CoreView on the App Store](https://apps.apple.com/us/app/coreview-for-ip-cameras/id6767356494).
+- [Download CoreView for Mac](https://acgao.com/content/files/coreview/downloads/CoreView-Latest.zip).
+- [Join the TestFlight beta](https://testflight.apple.com/join/dkujmNW6).
+
+| Device | Minimum operating system |
+| --- | --- |
+| iPhone | iOS 18.2 |
+| iPad | iPadOS 18.2 |
+| Mac | macOS 15 |
+| Apple TV | tvOS 18 |
+| Apple Vision Pro | visionOS 26 |
+
+A [home license](https://coreview.acgao.com/personal) costs **US$15 once per device**, is transferable, and has no subscription.
+Unlicensed streams run for five minutes at a time and can restart. Licensed devices can work offline for up to 30 days.
+
+[Schools and businesses](https://coreview.acgao.com/enterprise) use annual per-screen licensing, with deployment export and configuration through Jamf or other device management tools.
+Managed displays use a separate, read-only Space. Shared Spaces and Remote Access are not available to managed deployments in this release.
+
+## Report a bug or request a feature
+
+[Search existing issues](https://github.com/acgao-tech/CoreView/issues) before [opening a new issue](https://github.com/acgao-tech/CoreView/issues/new).
+
+For a bug report, include:
+
+- Your CoreView version, device model, and operating system version.
+- The steps to reproduce the problem, what you expected, and what happened.
+- Your camera model, connection type, and whether you use local, remote, or managed viewing.
+- Relevant screenshots or logs, with camera passwords, access tokens, and personal information removed.
+
+For a feature request, describe what you want to do and how the feature would help.
+For private support and diagnostic attachments, use **Settings > Support** in CoreView or the [support website](https://support.acgao.com/).
+
+## Guides and updates
+
+Use these pages for camera setup, deployment guidance, and current product news.
+
+- [View RTSP and ONVIF cameras on a Mac](https://coreview.acgao.com/guides/rtsp-onvif-cameras-on-mac).
+- [Watch IP cameras on Apple TV](https://coreview.acgao.com/guides/ip-cameras-on-apple-tv).
+- [Use UniFi Protect on a Mac](https://coreview.acgao.com/unifi-protect-mac).
+- [Plan camera walls for schools and offices](https://coreview.acgao.com/school-camera-video-wall).
+- [Read the release notes](https://acgao.com/coreview-release-notes/).
+- [Explore CoreView articles](https://acgao.com/tag/coreview/).
