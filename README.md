@@ -8,8 +8,9 @@
 Combine ONVIF, RTSP, UniFi Protect, and Rhombus cameras in one app. Open individual cameras or build a live camera wall.
 
 This repository is CoreView's public issue tracker. Report bugs, request features, and follow known issues here.
+For questions, setup help, and conversation with other users, use the [CoreView forum](https://forum.acgao.com/forums/coreview).
 
-**[Visit the CoreView website](https://coreview.acgao.com/) · [Browse issues](https://github.com/acgao-tech/CoreView/issues) · [Report an issue](https://github.com/acgao-tech/CoreView/issues/new)**
+**[Visit the CoreView website](https://coreview.acgao.com/) · [Join the forum](https://forum.acgao.com/forums/coreview) · [Browse issues](https://github.com/acgao-tech/CoreView/issues) · [Report an issue](https://github.com/acgao-tech/CoreView/issues/new)**
 
 ![CoreView on Mac showing camera groups, preview layouts, and folders for several properties.](assets/library.jpg)
 
@@ -78,6 +79,11 @@ Unlicensed streams run for five minutes at a time and can restart. Licensed devi
 
 [Schools and businesses](https://coreview.acgao.com/enterprise) use annual per-screen licensing, with deployment export and configuration through Jamf or other device management tools.
 Managed displays use a separate, read-only Space. Shared Spaces and Remote Access are not available to managed deployments in this release.
+
+## Ask a question
+
+The [CoreView forum](https://forum.acgao.com/forums/coreview) is the place for questions, camera setup help, and feedback.
+Post there if you are not sure whether a problem is a bug.
 
 ## Report a bug or request a feature
 
